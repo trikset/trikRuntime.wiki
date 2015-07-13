@@ -1,7 +1,7 @@
 - поставить себе какой-нибудь дистрибутив линукса (например, Убунту).
 - ставим на этот дистрибутив линукса Qt (командой `sudo apt-get qt-sdk`)
 - ставим Qt Script ( командой `sudo apt-get install qtscript5-dev`)
-- делаем, как написано в https://github.com/trikset/trikRuntime/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B5%D0%B3%D0%BE-%D0%BE%D0%BA%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F, в разделе "Установка и настройка SDK"
+- делаем, как написано в разделе [Установка и настройка SDK](https://github.com/trikset/trikRuntime/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B5%D0%B3%D0%BE-%D0%BE%D0%BA%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F#%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-sdk)
 - minicom тоже, скорее всего, понадобится, ставите его командой `sudo apt-get install minicom` и делаем, как написано в разделе "Настройка minicom" в инструкции. 
 - проверяем наличие гита, выполнив `git --version` в консоли. если его нет, ставим: `sudo apt-get install git`
 - вообще, имеет смысл ещё сделать `sudo apt-get install build-essential`. Qt вроде как имеет его в зависимостях, так что поставит сама, но на всякий случай.
